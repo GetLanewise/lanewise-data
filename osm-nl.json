@@ -3,8 +3,8 @@
 "source":"osm",
 "attribution":"© OpenStreetMap-bijdragers",
 "license":"ODbL-1.0",
-"generatedAt":1795753838889,
-"count":897,
+"generatedAt":1796014196925,
+"count":901,
 "cameras":[
 {"id":"osm:node/42116879","lat":50.9919777,"lon":5.8075297,"type":"SPEED","maxSpeed":80,"direction":235.0,"roadAxis":80.3,"travel":260.3,"updatedAt":1747318515000},
 {"id":"osm:node/42116931","lat":50.9919462,"lon":5.825434,"type":"SPEED","maxSpeed":80,"updatedAt":1762530774000},
@@ -902,6 +902,10 @@
 {"id":"osm:node/14345087105","lat":52.1429303,"lon":5.4190439,"type":"SPEED","maxSpeed":50,"direction":110.0,"roadAxis":94.8,"travel":274.8,"updatedAt":1793716984000},
 {"id":"osm:node/14367664701","lat":51.6265142,"lon":3.9106436,"type":"SPEED","maxSpeed":80,"maxSpeedSrc":"road","direction":10.0,"roadAxis":40.1,"updatedAt":1794413259000},
 {"id":"osm:node/14367664702","lat":51.626514,"lon":3.9106421,"type":"SPEED","maxSpeed":80,"maxSpeedSrc":"road","direction":240.0,"roadAxis":40.1,"updatedAt":1794413259000},
-{"id":"osm:node/14368494612","lat":52.2172958,"lon":5.9347522,"type":"SPEED","maxSpeed":50,"roadAxis":29.1,"updatedAt":1794429294000}
+{"id":"osm:node/14368494612","lat":52.2172958,"lon":5.9347522,"type":"SPEED","maxSpeed":50,"roadAxis":29.1,"updatedAt":1794429294000},
+{"id":"osm:node/14429890202","lat":52.2279635,"lon":5.3223107,"type":"SPEED","maxSpeed":80,"roadAxis":103.0,"updatedAt":1795955926000},
+{"id":"osm:node/14429890203","lat":52.2281461,"lon":5.3561085,"type":"SPEED","maxSpeed":80,"roadAxis":90.7,"updatedAt":1795955926000},
+{"id":"osm:node/14429890204","lat":52.2280615,"lon":5.3223529,"type":"SPEED","maxSpeed":80,"roadAxis":103.0,"updatedAt":1795955926000},
+{"id":"osm:node/14429890205","lat":52.2282455,"lon":5.3561156,"type":"SPEED","maxSpeed":80,"roadAxis":90.7,"updatedAt":1795955926000}
 ]
 }
